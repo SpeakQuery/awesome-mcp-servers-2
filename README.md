@@ -437,6 +437,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- [Mycel](https://github.com/SpeakQuery/mycel) - Drop-in MCP gateway and A2A mesh: one MCP server in front of all your MCP servers, with far less tool-definition context, Code Mode, refs for big results, a prompt-injection guard and OAuth login. Open source (Apache-2.0), TypeScript.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
